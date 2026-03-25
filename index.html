@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>National PhD Courses</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f8fafc;
+color:#0f172a;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:48px 24px;
+}
+
+.card{
+background:white;
+border:1px solid #e2e8f0;
+border-radius:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.hero{
+padding:32px;
+margin-bottom:32px;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:120px 1fr;
+gap:24px;
+align-items:center;
+}
+
+.profile-img{
+width:112px;
+height:112px;
+border-radius:20px;
+object-fit:cover;
+}
+
+.badge{
+display:inline-block;
+padding:6px 12px;
+border-radius:999px;
+background:#f1f5f9;
+font-size:14px;
+margin-bottom:10px;
+font-weight:600;
+}
+
+h1{
+margin:0;
+font-size:42px;
+}
+
+.subtitle{
+margin-top:8px;
+font-size:22px;
+color:#334155;
+}
+
+.lead{
+margin-top:14px;
+font-size:18px;
+color:#475569;
+line-height:1.6;
+}
+
+.info{
+padding:24px;
+margin-bottom:32px;
+}
+
+.info-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.info-label{
+font-size:13px;
+font-weight:700;
+letter-spacing:1px;
+color:#64748b;
+text-transform:uppercase;
+margin-bottom:6px;
+}
+
+.info-text{
+font-size:18px;
+}
+
+.courses-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.course-card{
+padding:24px;
+transition:0.2s;
+}
+
+.course-card:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 24px rgba(0,0,0,0.08);
+}
+
+.emoji{
+font-size:42px;
+margin-bottom:10px;
+}
+
+h2{
+margin:0;
+font-size:26px;
+}
+
+.course-text{
+margin:14px 0 24px;
+color:#475569;
+line-height:1.6;
+}
+
+.button{
+display:inline-block;
+background:#0f172a;
+color:white;
+padding:14px 18px;
+border-radius:12px;
+text-decoration:none;
+font-weight:600;
+}
+
+.button:hover{
+background:#1e293b;
+}
+
+footer{
+margin-top:32px;
+padding:20px;
+font-size:14px;
+color:#64748b;
+}
+
+@media(max-width:900px){
+
+.info-grid{
+grid-template-columns:1fr;
+}
+
+.courses-grid{
+grid-template-columns:1fr;
+}
+
+.hero-grid{
+grid-template-columns:1fr;
+}
+
+h1{
+font-size:32px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="card hero">
+
+<div class="hero-grid">
+
+<img src="tom-smith.jpg" alt="Professor Tom Smith" class="profile-img">
+
+<div>
+
+<div class="badge">National PhD Courses</div>
+
+<h1>Course Access Portal</h1>
+
+<p class="subtitle">with Professor Tom Smith</p>
+
+<p class="lead">
+National PhD courses coordinated by <strong>Professor Tom Smith</strong>.
+Access videos, lecture notes, and readings for each course below.
+</p>
+
+</div>
+</div>
+</header>
+
+
+<section class="card info">
+
+<div class="info-grid">
+
+<div>
+<p class="info-label">Course Coordinator</p>
+<p class="info-text"><strong>Professor Tom Smith</strong></p>
+</div>
+
+<div>
+<p class="info-label">Resources</p>
+<p class="info-text">Videos, lecture notes, and readings</p>
+</div>
+
+<div>
+<p class="info-label">Access</p>
+<p class="info-text">Dropbox folders</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="courses-grid">
+
+<div class="card course-card">
+
+<div class="emoji">📘</div>
+
+<h2>Research Methodologies</h2>
+
+<p class="course-text">
+Videos, lecture notes, and readings for the National PhD course in Research Methodologies.
+</p>
+
+<a class="button"
+href="https://www.dropbox.com/sh/kegyvvx7omc19u4/AAAK3_eCp9x1ko6khozw6WUga?dl=0"
+target="_blank">
+Open course materials
+</a>
+
+</div>
+
+
+<div class="card course-card">
+
+<div class="emoji">📊</div>
+
+<h2>Finance Empirical</h2>
+
+<p class="course-text">
+Course materials covering empirical finance including videos, lecture notes, and readings.
+</p>
+
+<a class="button"
+href="https://www.dropbox.com/sh/vgl1lpcmj2bbs1p/AADe-IJxO7DCMNqNIPfEao0aa?dl=0"
+target="_blank">
+Open course materials
+</a>
+
+</div>
+
+
+<div class="card course-card">
+
+<div class="emoji">📈</div>
+
+<h2>Finance Theory</h2>
+
+<p class="course-text">
+Access theory-focused finance course materials including readings, lecture notes, and videos.
+</p>
+
+<a class="button"
+href="https://www.dropbox.com/sh/litjyw75091cmge/AACorH16sh67ZCX8GmdSbWh2a?dl=0"
+target="_blank">
+Open course materials
+</a>
+
+</div>
+
+</section>
+
+
+<footer class="card">
+This page provides direct access to the Dropbox folders for the three National PhD courses.
+</footer>
+
+</div>
+
+</body>
+</html>
